@@ -1,0 +1,9 @@
+categoria,puntos,altura_mediana_m,p90_m,con_arboles_pct
+"agave probable, plantado antes de la imagen",46.0,0.0,0.0,2.2
+"agave probable, plantado después (lo que había antes)",1550.0,0.0,0.0,7.3
+agave de las reglas descartado,1599.0,0.0,0.0,14.5
+cohorte 2024 (reglas),800.0,0.0,0.0,19.8
+cultivo anual,800.0,0.0,0.0,22.8
+pastizal / matorral,800.0,0.0,0.0,22.9
+selva baja,800.0,1.0,2.2,43.6
+bosque,800.0,9.0,12.0,88.2

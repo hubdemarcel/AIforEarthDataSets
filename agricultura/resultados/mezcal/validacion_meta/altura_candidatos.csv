@@ -1,0 +1,18 @@
+municipio,categoria,puntos,altura_mediana_m,p90_m,con_arboles_pct
+Coatecas Altas,agave de las reglas descartado,22.0,0.0,0.0,18.2
+Coatecas Altas,"agave probable, plantado antes de la imagen",1.0,0.0,1.0,0.0
+Coatecas Altas,"agave probable, plantado después (lo que había antes)",26.0,0.0,0.0,7.7
+Heroica Ciudad de Ejutla de Crespo,agave de las reglas descartado,150.0,0.0,0.0,10.7
+Heroica Ciudad de Ejutla de Crespo,"agave probable, plantado después (lo que había antes)",183.0,0.0,0.0,3.3
+La Pe,agave de las reglas descartado,13.0,0.0,0.0,0.0
+La Pe,"agave probable, plantado después (lo que había antes)",44.0,0.0,0.0,2.3
+Ocotlán de Morelos,agave de las reglas descartado,81.0,0.0,0.0,2.5
+Ocotlán de Morelos,"agave probable, plantado después (lo que había antes)",39.0,0.0,0.0,2.6
+San Pedro Quiatoni,agave de las reglas descartado,472.0,0.0,0.0,6.8
+San Pedro Quiatoni,"agave probable, plantado antes de la imagen",19.0,0.0,0.0,5.3
+San Pedro Quiatoni,"agave probable, plantado después (lo que había antes)",530.0,0.0,0.0,1.7
+Santa María Zoquitlán,agave de las reglas descartado,41.0,1.0,5.0,53.7
+Santa María Zoquitlán,"agave probable, plantado después (lo que había antes)",170.0,0.0,0.0,10.6
+Villa Sola de Vega,agave de las reglas descartado,178.0,0.0,1.0,24.2
+Villa Sola de Vega,"agave probable, plantado antes de la imagen",9.0,0.0,0.0,0.0
+Villa Sola de Vega,"agave probable, plantado después (lo que había antes)",44.0,0.0,0.0,6.8
