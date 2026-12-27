@@ -1,0 +1,27 @@
+id_cuenca,clave_rh,region,cuenca,km2_jalisco,km2_nayarit,sitios,manifestaciones_registradas,temp_max_c,lista
+43,12,Lerma-Santiago,Lago Chapala,5246.0,0.0,10,49.0,92.0,JAL-01 Atoyac-Cacaluta; JAL-02 San Marcos Evangelista-El Pantano; JAL-04 Acatlán de Juárez; JAL-05 Villa Corona (Chimulco / Agua Caliente); JAL-06 Atotonilco El Bajo; JAL-08 San Miguel Mazatepec; JAL-09 Chapala Sur; JAL-10 Jocotepec; JAL-11 Chapala Norte; JAL-17 Termal Cosalá
+54,13,Huicicila,Río Huicicila-San Blas,0.0,3487.0,5,14.0,91.0,NAY-01 El Molote; NAY-02 La Ínsula-Los Hervores; NAY-03 Agua Caliente Jamurca; NAY-06 Nuevo Ixtlán; NAY-07 Las Guásimas
+47,12,Lerma-Santiago,Río Santiago Guadalajara,9534.0,2.0,4,19.0,95.0,JAL-12 Poncitlán-Zapotlán del Rey; JAL-15 La Soledad; JAL-16 Colimilla; JAL-21 Río Verde (aguas termales)
+57,14,Ameca,Río Ameca-Atenguillo,3919.0,1793.0,3,,92.0,NAY-04 Las Cuevas (Graben de Compostela); NAY-05 Volcán Ceboruco (fumarolas); NAY-09 Jala (aguas termales)
+55,14,Ameca,La Vega-Cocula,1965.0,0.0,2,10.0,93.0,JAL-07 Estipac; JAL-14 La Primavera-Santa Rita-El Frayle (Río Caliente)
+41,12,Lerma-Santiago,Río Verde Grande,11832.0,0.0,2,,,JAL-20 La Peñita (Temacapulín); JAL-22 El Venado
+62,16,Armeria-Coahuayana,Río Armería,7828.0,0.0,1,14.0,78.0,JAL-13 Agua Caliente
+52,12,Lerma-Santiago,Santiago-Aguamilpa,677.0,6224.0,1,,,NAY-08 Agua Caliente
+56,14,Ameca,Río Ameca-Ixtapa,3467.0,1088.0,1,,,JAL-18 Aguas Termales La Desembocada
+61,16,Armeria-Coahuayana,Río Coahuayana,4448.0,0.0,1,,,JAL-19 Las Jaras
+38,11,Presidio-San Pedro,Río Acaponeta,0.0,5989.0,0,,,
+39,11,Presidio-San Pedro,Río Baluarte,0.0,88.0,0,,,
+40,11,Presidio-San Pedro,Río San Pedro,0.0,3292.0,0,,,
+44,12,Lerma-Santiago,Río Lerma-Chapala,1736.0,0.0,0,,,
+45,12,Lerma-Santiago,Río Juchipila,565.0,0.0,0,,,
+46,12,Lerma-Santiago,Río Bolaños,5127.0,816.0,0,,,
+48,12,Lerma-Santiago,Río Lerma-Salamanca,1140.0,0.0,0,,,
+49,12,Lerma-Santiago,Río Huaynamota,3760.0,4789.0,0,,,
+53,13,Huicicila,Río Cuale-Pitillal,1501.0,1.0,0,,,
+58,15,Costa de Jalisco,Río Chacala-Purificación,3443.0,0.0,0,,,
+59,15,Costa de Jalisco,Río San Nicolás-Cuitzamala,3731.0,0.0,0,,,
+60,15,Costa de Jalisco,Río Tomatlán-Tecuán,3875.0,0.0,0,,,
+63,17,Costa de Michoacán,Río Cachán o Cualcomán y otros,5.0,0.0,0,,,
+65,18,Balsas,Río Tepalcatepec,3792.0,0.0,0,,,
+153,37,El Salado,Presa San José-Los Pilares,349.0,0.0,0,,,
+159,38,Islas,Isla,0.0,212.0,0,,,

@@ -1,0 +1,32 @@
+id,nombre,estado,municipio,tipo,n_manifestaciones,temp_min_c,temp_max_c,gasto_lps,quimica,ph,lat,lon,consulta,fuente,nota
+JAL-01,Atoyac-Cacaluta,Jalisco,Atoyac,zona geotérmica,6,26,40,1,bicarbonatada sódica,7.2-8.1,,,"Atoyac, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),
+JAL-02,San Marcos Evangelista-El Pantano,Jalisco,Zacoalco de Torres,zona geotérmica,8,43,92,1,sulfato clorurada y bicarbonatada sódica,7.1-8.0,,,"San Marcos Evangelista, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),"localidad San Marcos Evangelista de Zacoalco de Torres (cerca de las zonas 1-8, todas en Zacoalco–Villa Corona–Acatlán)"
+JAL-03,Los Pozos,Jalisco,,zona geotérmica,3,30,32,10-50,bicarbonatada sódica,8.2-8.3,,,,INEGI 2000 cuadro 6.2 (CNA 1996),"sin ubicar: el nombre Los Pozos se repite; la tabla la pone entre las zonas de Zacoalco–Acatlán, pero el geocodificador da Huejúcar (norte). Falta confirmar"
+JAL-04,Acatlán de Juárez,Jalisco,Acatlán de Juárez,zona geotérmica,3,30,31,3-60,bicarbonatada sódica,7.8-8.2,,,"Acatlán de Juárez, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),
+JAL-05,Villa Corona (Chimulco / Agua Caliente),Jalisco,Villa Corona,zona geotérmica,12,30,42,5-20,bicarbonatada sódica,7.2-8.4,,,"Villa Corona, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),balnearios Chimulco y Agua Caliente
+JAL-06,Atotonilco El Bajo,Jalisco,Villa Corona,zona geotérmica,2,34,39,<1,bicarbonatada sódica,8.0-8.1,,,"Atotonilco el Bajo, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),
+JAL-07,Estipac,Jalisco,Villa Corona,zona geotérmica,3,29,29,3,bicarbonatada sódica,7.7-8.0,,,"Estipac, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),
+JAL-08,San Miguel Mazatepec,Jalisco,Tala,zona geotérmica,5,32,67,4-40,bicarbonatada sódica,7.8-8.4,,,"San Isidro Mazatepec, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),en Tala hay San Isidro y San Antonio Mazatepec; se ubica con San Isidro
+JAL-09,Chapala Sur,Jalisco,,zona geotérmica,5,25,33,5-20,bicarbonatada sódica,8.1-8.6,,,"Tuxcueca, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),ubicación dudosa: ribera sur del lago; se ubica en Tuxcueca
+JAL-10,Jocotepec,Jalisco,Jocotepec,zona geotérmica,2,,,1,bicarbonatada sódica,7.9-8.2,,,"Jocotepec, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),temperatura sin dato
+JAL-11,Chapala Norte,Jalisco,Chapala,zona geotérmica,6,64,85,2-4,bicarbonatada sódica,7.9-8.2,,,"Chapala, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),
+JAL-12,Poncitlán-Zapotlán del Rey,Jalisco,Poncitlán,zona geotérmica,7,23,35,1-3,bicarbonatada sódica,7.5-8.8,,,"Poncitlán, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),
+JAL-13,Agua Caliente,Jalisco,,zona geotérmica,14,25,78,1-64,bicarbonatada cálcica y sódica,7.3-8.6,,,"Agua Caliente, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),ubicación dudosa: hay muchas localidades Agua Caliente; se toma la de Atemajac de Brizuela (falta confirmar)
+JAL-14,La Primavera-Santa Rita-El Frayle (Río Caliente),Jalisco,Zapopan / Tala,zona geotérmica,7,26,93,40-60,bicarbonatada sódica,6.8-7.8,20.66,-103.58,,INEGI 2000 cuadro 6.2 (CNA 1996),coordenada aproximada del Bosque La Primavera; CFE perforó pozos geotérmicos
+JAL-15,La Soledad,Jalisco,Zapopan,zona geotérmica,9,29,95,5-30,bicarbonatada sódica,6.6-8.4,,,"La Soledad, Zapopan, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),"ubicación dudosa: se toma La Soledad de Zapopan (barranca del río Santiago), entre las zonas 14 y 16"
+JAL-16,Colimilla,Jalisco,Tonalá,zona geotérmica,3,46,48,10-40,bicarbonatada sódica,7.6-8.4,,,"Colimilla, Jalisco",INEGI 2000 cuadro 6.2 (CNA 1996),barranca del río Santiago
+JAL-17,Termal Cosalá,Jalisco,Jocotepec,manantial,,42,42,,,,20.2847,-103.3319,,OpenStreetMap nodo 12164664601; temperatura de prensa turística,San Juan Cosalá
+JAL-18,Aguas Termales La Desembocada,Jalisco,Puerto Vallarta,manantial,,,,,,,20.7179,-105.1365,,OpenStreetMap nodo 14513207439,
+JAL-19,Las Jaras,Jalisco,Tamazula de Gordiano,balneario termal,,,,,,,,,"Tamazula de Gordiano, Jalisco",México Desconocido (turismo),ubicación a nivel municipio
+JAL-20,La Peñita (Temacapulín),Jalisco,Cañadas de Obregón,balneario termal,,,,,,,,,"Temacapulín, Jalisco",BBVA Pueblos Mágicos (turismo),
+JAL-21,Río Verde (aguas termales),Jalisco,Cuquío,manantial,,,,,,,,,"Cuquío, Jalisco",El Cronista (turismo),ubicación a nivel municipio
+JAL-22,El Venado,Jalisco,Acatic,balneario termal,,,,,,,,,"Acatic, Jalisco",El Cronista (turismo),ubicación a nivel municipio
+NAY-01,El Molote,Nayarit,Xalisco,zona geotérmica,14,65,91,,clorurada sódica a bicarbonatada sódica,,21.25,-105.0,,Nájera-Rocha et al. 2023 (Quivera 25-1),coordenada aproximada de la zona Los Hervores-El Molote; 36 MW estimados (Hiriart 2011)
+NAY-02,La Ínsula-Los Hervores,Nayarit,Xalisco,manantial,,28,28,,bicarbonatada sódica,,,,"El Molote, Nayarit",Nájera-Rocha et al. 2023 (Quivera 25-1),al oeste del rancho El Molote
+NAY-03,Agua Caliente Jamurca,Nayarit,Compostela,manantial,,49,49,,clorurada sódica,,,,"Las Varas, Nayarit",Nájera-Rocha et al. 2023 (Quivera 25-1),al sur y sureste de Las Varas
+NAY-04,Las Cuevas (Graben de Compostela),Nayarit,San Pedro Lagunillas,zona geotérmica,,34,34,,bicarbonatada sódica,,21.1628,-104.7217,,Nájera-Rocha et al. 2023 (Quivera 25-1),5 km al sur de San Pedro Lagunillas; 110 MW estimados; campo Domo San Pedro en operación
+NAY-05,Volcán Ceboruco (fumarolas),Nayarit,Jala / Ahuacatlán,fumarola,,82,92,,,,21.12,-104.51,,Nájera-Rocha et al. 2023 (Quivera 25-1),cráter Cinco Bocas; 74 MW estimados
+NAY-06,Nuevo Ixtlán,Nayarit,Compostela,balneario termal,,,,,,,,,"Rincón de Guayabitos, Nayarit",El Cronista (turismo),ubicación dudosa: sin coordenadas publicadas; Sierra de Vallejo tierra adentro de Rincón de Guayabitos; más de 30 albercas
+NAY-07,Las Guásimas,Nayarit,San Pedro Lagunillas,balneario termal,,,,,,,,,"San Pedro Lagunillas, Nayarit",Posta (turismo),ubicación a nivel cabecera
+NAY-08,Agua Caliente,Nayarit,,manantial,,,,,,,21.563,-104.8496,,OpenStreetMap vía 162865379,baño público con nombre Agua Caliente
+NAY-09,Jala (aguas termales),Nayarit,Jala,manantial,,,,,,,,,"Jala, Nayarit",Sectur Nayarit (turismo),ubicación a nivel cabecera

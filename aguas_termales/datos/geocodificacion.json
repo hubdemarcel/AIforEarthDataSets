@@ -1,0 +1,1720 @@
+{
+ "Atoyac, Jalisco": [
+  {
+   "place_id": 313191180,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605561,
+   "lat": "20.0069577",
+   "lon": "-103.4472817",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.4381868346284336,
+   "addresstype": "county",
+   "name": "Atoyac",
+   "display_name": "Atoyac, Región Sur, Jalisco, México",
+   "address": {
+    "county": "Atoyac",
+    "state_district": "Región Sur",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "19.8807335",
+    "20.1334090",
+    "-103.6122362",
+    "-103.2968364"
+   ]
+  },
+  {
+   "place_id": 313081431,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2922671730,
+   "lat": "20.0087640",
+   "lon": "-103.5173045",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Atoyac",
+   "display_name": "Atoyac, Región Sur, Jalisco, 49200, México",
+   "address": {
+    "town": "Atoyac",
+    "county": "Atoyac",
+    "state_district": "Región Sur",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "49200",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "19.9687640",
+    "20.0487640",
+    "-103.5573045",
+    "-103.4773045"
+   ]
+  }
+ ],
+ "San Marcos Evangelista, Jalisco": [
+  {
+   "place_id": 312570380,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2934450046,
+   "lat": "20.3208752",
+   "lon": "-103.5328310",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670666742961772,
+   "addresstype": "village",
+   "name": "San Marcos Evangelista",
+   "display_name": "San Marcos Evangelista, Zacoalco de Torres, Región Sur, Jalisco, 45770, México",
+   "address": {
+    "village": "San Marcos Evangelista",
+    "county": "Zacoalco de Torres",
+    "state_district": "Región Sur",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45770",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3008752",
+    "20.3408752",
+    "-103.5528310",
+    "-103.5128310"
+   ]
+  }
+ ],
+ "Los Pozos, Jalisco": [
+  {
+   "place_id": 314146207,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 458180752,
+   "lat": "22.3619162",
+   "lon": "-103.2172058",
+   "class": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05337333409628439,
+   "addresstype": "residential",
+   "name": "Los Pozos",
+   "display_name": "Los Pozos, Huejúcar, Región Norte, Jalisco, 46260, México",
+   "address": {
+    "road": "Los Pozos",
+    "town": "Huejúcar",
+    "county": "Huejúcar",
+    "state_district": "Región Norte",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "46260",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "22.3594108",
+    "22.3637749",
+    "-103.2210939",
+    "-103.2125484"
+   ]
+  },
+  {
+   "place_id": 310550027,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 890742867,
+   "lat": "22.3639883",
+   "lon": "-103.2229003",
+   "class": "highway",
+   "type": "track",
+   "place_rank": 26,
+   "importance": 0.05337333409628439,
+   "addresstype": "track",
+   "name": "Los Pozos",
+   "display_name": "Los Pozos, Huejúcar, Región Norte, Jalisco, 46260, México",
+   "address": {
+    "road": "Los Pozos",
+    "town": "Huejúcar",
+    "county": "Huejúcar",
+    "state_district": "Región Norte",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "46260",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "22.3637749",
+    "22.3641836",
+    "-103.2247137",
+    "-103.2210939"
+   ]
+  }
+ ],
+ "Acatlán de Juárez, Jalisco": [
+  {
+   "place_id": 314574537,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605457,
+   "lat": "20.4239705",
+   "lon": "-103.6013032",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.44297043555740573,
+   "addresstype": "county",
+   "name": "Acatlán de Juárez",
+   "display_name": "Acatlán de Juárez, Región Centro, Jalisco, México",
+   "address": {
+    "county": "Acatlán de Juárez",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3422126",
+    "20.5056873",
+    "-103.6884244",
+    "-103.5362580"
+   ]
+  },
+  {
+   "place_id": 312291507,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1086589760,
+   "lat": "20.4219660",
+   "lon": "-103.5916753",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Acatlán de Juárez",
+   "display_name": "Acatlán de Juárez, Región Centro, Jalisco, 45700, México",
+   "address": {
+    "town": "Acatlán de Juárez",
+    "county": "Acatlán de Juárez",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45700",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3819660",
+    "20.4619660",
+    "-103.6316753",
+    "-103.5516753"
+   ]
+  }
+ ],
+ "Villa Corona, Jalisco": [
+  {
+   "place_id": 312250695,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5606598,
+   "lat": "20.3891429",
+   "lon": "-103.6855272",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.42645767985497673,
+   "addresstype": "county",
+   "name": "Villa Corona",
+   "display_name": "Villa Corona, Región Centro, Jalisco, México",
+   "address": {
+    "county": "Villa Corona",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.2433161",
+    "20.5349992",
+    "-103.7898761",
+    "-103.6129506"
+   ]
+  },
+  {
+   "place_id": 312484675,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 60311413,
+   "lat": "20.4170565",
+   "lon": "-103.6646956",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Villa Corona",
+   "display_name": "Villa Corona, Región Centro, Jalisco, 45730, México",
+   "address": {
+    "town": "Villa Corona",
+    "county": "Villa Corona",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45730",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.4054128",
+    "20.4280806",
+    "-103.6855113",
+    "-103.6543097"
+   ]
+  }
+ ],
+ "Atotonilco el Bajo, Jalisco": [
+  {
+   "place_id": 312994456,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 12619987490,
+   "lat": "20.3515090",
+   "lon": "-103.6728968",
+   "class": "amenity",
+   "type": "townhall",
+   "place_rank": 30,
+   "importance": 4.0000762951049326e-05,
+   "addresstype": "amenity",
+   "name": "Delegación Municipal Atotonilco El Bajo",
+   "display_name": "Delegación Municipal Atotonilco El Bajo, 54.0, Calle Ramón Corona, Villa Corona, Región Centro, Jalisco, 45745, México",
+   "address": {
+    "amenity": "Delegación Municipal Atotonilco El Bajo",
+    "house_number": "54.0",
+    "road": "Calle Ramón Corona",
+    "county": "Villa Corona",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45745",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3514590",
+    "20.3515590",
+    "-103.6729468",
+    "-103.6728468"
+   ]
+  },
+  {
+   "place_id": 312974109,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 12619987498,
+   "lat": "20.3542626",
+   "lon": "-103.6699019",
+   "class": "amenity",
+   "type": "grave_yard",
+   "place_rank": 30,
+   "importance": 4.0000762951049326e-05,
+   "addresstype": "amenity",
+   "name": "Cementerio La Purísima de Atotonilco El Bajo",
+   "display_name": "Cementerio La Purísima de Atotonilco El Bajo, 2.0, Calle Parroquia, Villa Corona, Región Centro, Jalisco, 45745, México",
+   "address": {
+    "amenity": "Cementerio La Purísima de Atotonilco El Bajo",
+    "house_number": "2.0",
+    "road": "Calle Parroquia",
+    "county": "Villa Corona",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45745",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3542126",
+    "20.3543126",
+    "-103.6699519",
+    "-103.6698519"
+   ]
+  }
+ ],
+ "Estipac, Jalisco": [
+  {
+   "place_id": 312566134,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 11240336119,
+   "lat": "20.3619435",
+   "lon": "-103.7244344",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670666742961772,
+   "addresstype": "village",
+   "name": "Estipac",
+   "display_name": "Estipac, Villa Corona, Región Centro, Jalisco, 45740, México",
+   "address": {
+    "village": "Estipac",
+    "county": "Villa Corona",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45740",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3419435",
+    "20.3819435",
+    "-103.7444344",
+    "-103.7044344"
+   ]
+  },
+  {
+   "place_id": 312593751,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3802573373,
+   "lat": "20.3628910",
+   "lon": "-103.7268210",
+   "class": "amenity",
+   "type": "university",
+   "place_rank": 30,
+   "importance": 4.0000762951049326e-05,
+   "addresstype": "amenity",
+   "name": "Estipac",
+   "display_name": "Estipac, Calle Hidalgo, Estipac, Villa Corona, Región Centro, Jalisco, 45740, México",
+   "address": {
+    "amenity": "Estipac",
+    "road": "Calle Hidalgo",
+    "village": "Estipac",
+    "county": "Villa Corona",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45740",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3628410",
+    "20.3629410",
+    "-103.7268710",
+    "-103.7267710"
+   ]
+  }
+ ],
+ "San Isidro Mazatepec, Jalisco": [
+  {
+   "place_id": 313251827,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1086388193,
+   "lat": "20.5231060",
+   "lon": "-103.6117738",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670416800183103,
+   "addresstype": "village",
+   "name": "San Isidro Mazatepec",
+   "display_name": "San Isidro Mazatepec, Tala, Región Valles, Jalisco, 45340, México",
+   "address": {
+    "village": "San Isidro Mazatepec",
+    "county": "Tala",
+    "state_district": "Región Valles",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45340",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.5031060",
+    "20.5431060",
+    "-103.6317738",
+    "-103.5917738"
+   ]
+  }
+ ],
+ "Tuxcueca, Jalisco": [
+  {
+   "place_id": 313038815,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5606565,
+   "lat": "20.1393828",
+   "lon": "-103.1893940",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.4369550014316256,
+   "addresstype": "county",
+   "name": "Tuxcueca",
+   "display_name": "Tuxcueca, Región Ciénega, Jalisco, México",
+   "address": {
+    "county": "Tuxcueca",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.0519934",
+    "20.2266153",
+    "-103.3751431",
+    "-103.1488287"
+   ]
+  },
+  {
+   "place_id": 425864724,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2870685932,
+   "lat": "20.1540850",
+   "lon": "-103.1849796",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.1600375013351644,
+   "addresstype": "town",
+   "name": "Tuxcueca",
+   "display_name": "Tuxcueca, Región Ciénega, Jalisco, 49430, México",
+   "address": {
+    "town": "Tuxcueca",
+    "county": "Tuxcueca",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "49430",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.1140850",
+    "20.1940850",
+    "-103.2249796",
+    "-103.1449796"
+   ]
+  }
+ ],
+ "Jocotepec, Jalisco": [
+  {
+   "place_id": 313354471,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605934,
+   "lat": "20.2893470",
+   "lon": "-103.4368646",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.4441693804222088,
+   "addresstype": "county",
+   "name": "Jocotepec",
+   "display_name": "Jocotepec, Región Ciénega, Jalisco, México",
+   "address": {
+    "county": "Jocotepec",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.1673571",
+    "20.4113358",
+    "-103.5483061",
+    "-103.2863198"
+   ]
+  },
+  {
+   "place_id": 312618954,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1623008372,
+   "lat": "20.2861698",
+   "lon": "-103.4300345",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Jocotepec",
+   "display_name": "Jocotepec, Región Ciénega, Jalisco, 45800, México",
+   "address": {
+    "town": "Jocotepec",
+    "county": "Jocotepec",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45800",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.2461698",
+    "20.3261698",
+    "-103.4700345",
+    "-103.3900345"
+   ]
+  }
+ ],
+ "Chapala, Jalisco": [
+  {
+   "place_id": 312031886,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605637,
+   "lat": "20.2797645",
+   "lon": "-103.2203586",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.44592762116740453,
+   "addresstype": "county",
+   "name": "Chapala",
+   "display_name": "Chapala, Región Ciénega, Jalisco, México",
+   "address": {
+    "county": "Chapala",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.1526048",
+    "20.4065625",
+    "-103.4220109",
+    "-103.0229883"
+   ]
+  },
+  {
+   "place_id": 311854244,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 299808165,
+   "lat": "20.2954814",
+   "lon": "-103.1898601",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.1600403227283131,
+   "addresstype": "town",
+   "name": "Chapala",
+   "display_name": "Chapala, Región Ciénega, Jalisco, 45900, México",
+   "address": {
+    "town": "Chapala",
+    "county": "Chapala",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45900",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.2554814",
+    "20.3354814",
+    "-103.2298601",
+    "-103.1498601"
+   ]
+  }
+ ],
+ "Poncitlán, Jalisco": [
+  {
+   "place_id": 313832365,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5606159,
+   "lat": "20.2639653",
+   "lon": "-102.8827986",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.43078765384924406,
+   "addresstype": "county",
+   "name": "Poncitlán",
+   "display_name": "Poncitlán, Región Ciénega, Jalisco, México",
+   "address": {
+    "county": "Poncitlán",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.1060478",
+    "20.4223378",
+    "-103.1157327",
+    "-102.6789145"
+   ]
+  },
+  {
+   "place_id": 310020981,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3627202517,
+   "lat": "20.3792881",
+   "lon": "-102.9246940",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Poncitlán",
+   "display_name": "Poncitlán, Región Ciénega, Jalisco, 45980, México",
+   "address": {
+    "town": "Poncitlán",
+    "county": "Poncitlán",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45980",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3392881",
+    "20.4192881",
+    "-102.9646940",
+    "-102.8846940"
+   ]
+  }
+ ],
+ "Agua Caliente, Jalisco": [
+  {
+   "place_id": 311811698,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6302580070,
+   "lat": "20.1920037",
+   "lon": "-103.8159929",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670416800183103,
+   "addresstype": "village",
+   "name": "Agua Caliente",
+   "display_name": "Agua Caliente, Atemajac de Brizuela, Región Sur, Jalisco, México",
+   "address": {
+    "village": "Agua Caliente",
+    "county": "Atemajac de Brizuela",
+    "state_district": "Región Sur",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.1720037",
+    "20.2120037",
+    "-103.8359929",
+    "-103.7959929"
+   ]
+  },
+  {
+   "place_id": 435698961,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 14491546291,
+   "lat": "20.5179947",
+   "lon": "-103.8247294",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670416800183103,
+   "addresstype": "village",
+   "name": "Agua Caliente",
+   "display_name": "Agua Caliente, Cocula, Región Valles, Jalisco, 48510, México",
+   "address": {
+    "village": "Agua Caliente",
+    "county": "Cocula",
+    "state_district": "Región Valles",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "48510",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.4979947",
+    "20.5379947",
+    "-103.8447294",
+    "-103.8047294"
+   ]
+  },
+  {
+   "place_id": 312569339,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 9041617215,
+   "lat": "21.3739307",
+   "lon": "-101.9153612",
+   "class": "place",
+   "type": "quarter",
+   "place_rank": 20,
+   "importance": 0.13338738155184252,
+   "addresstype": "quarter",
+   "name": "Agua Caliente",
+   "display_name": "Agua Caliente, Lagos de Moreno, Región Altos Norte, Jalisco, 47430, México",
+   "address": {
+    "quarter": "Agua Caliente",
+    "city": "Lagos de Moreno",
+    "county": "Lagos de Moreno",
+    "state_district": "Región Altos Norte",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "47430",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.3639307",
+    "21.3839307",
+    "-101.9253612",
+    "-101.9053612"
+   ]
+  },
+  {
+   "place_id": 311867471,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6833883058,
+   "lat": "20.2942980",
+   "lon": "-102.7468064",
+   "class": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.1333733340962844,
+   "addresstype": "hamlet",
+   "name": "Agua Caliente",
+   "display_name": "Agua Caliente, Ocotlán, Región Ciénega, Jalisco, 47795, México",
+   "address": {
+    "hamlet": "Agua Caliente",
+    "city": "Ocotlán",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "47795",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.2742980",
+    "20.3142980",
+    "-102.7668064",
+    "-102.7268064"
+   ]
+  },
+  {
+   "place_id": 311811446,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 961429059,
+   "lat": "20.4243314",
+   "lon": "-102.3765911",
+   "class": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08003750133516438,
+   "addresstype": "park",
+   "name": "Agua Caliente",
+   "display_name": "Agua Caliente, Santa Rita, Ayotlán, Región Ciénega, Jalisco, México",
+   "address": {
+    "park": "Agua Caliente",
+    "village": "Santa Rita",
+    "county": "Ayotlán",
+    "state_district": "Región Ciénega",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.4230977",
+    "20.4252855",
+    "-102.3780284",
+    "-102.3759878"
+   ]
+  }
+ ],
+ "La Soledad, Jalisco": [
+  {
+   "place_id": 323672594,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 11600862194,
+   "lat": "20.3948461",
+   "lon": "-103.5850346",
+   "class": "place",
+   "type": "isolated_dwelling",
+   "place_rank": 22,
+   "importance": 0.10670666742961774,
+   "addresstype": "isolated_dwelling",
+   "name": "La Soledad",
+   "display_name": "La Soledad, El Quelele, Acatlán de Juárez, Región Centro, Jalisco, 45700, México",
+   "address": {
+    "isolated_dwelling": "La Soledad",
+    "hamlet": "El Quelele",
+    "town": "Acatlán de Juárez",
+    "county": "Acatlán de Juárez",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45700",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3947961",
+    "20.3948961",
+    "-103.5850846",
+    "-103.5849846"
+   ]
+  },
+  {
+   "place_id": 311801330,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 9852325797,
+   "lat": "20.7061300",
+   "lon": "-103.3629600",
+   "class": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 7.07431143663236e-05,
+   "addresstype": "highway",
+   "name": "La Soledad",
+   "display_name": "La Soledad, MEX 54, Jardines del Country, Guadalajara, Región Centro, Jalisco, 44210, México",
+   "address": {
+    "highway": "La Soledad",
+    "road": "MEX 54",
+    "neighbourhood": "Jardines del Country",
+    "city": "Guadalajara",
+    "county": "Guadalajara",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "44210",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.7060800",
+    "20.7061800",
+    "-103.3630100",
+    "-103.3629100"
+   ]
+  },
+  {
+   "place_id": 314814963,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3802580358,
+   "lat": "21.0680560",
+   "lon": "-102.2230560",
+   "class": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 5.020752269774956e-05,
+   "addresstype": "amenity",
+   "name": "La Soledad",
+   "display_name": "La Soledad, La Paz, San Julián, Región Altos Sur, Jalisco, 47140, México",
+   "address": {
+    "amenity": "La Soledad",
+    "road": "La Paz",
+    "town": "San Julián",
+    "county": "San Julián",
+    "state_district": "Región Altos Sur",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "47140",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.0680060",
+    "21.0681060",
+    "-102.2231060",
+    "-102.2230060"
+   ]
+  },
+  {
+   "place_id": 312715558,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3802580359,
+   "lat": "21.5344440",
+   "lon": "-102.1880560",
+   "class": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 4.0000762951049326e-05,
+   "addresstype": "amenity",
+   "name": "La Soledad",
+   "display_name": "La Soledad, Camino a La Soledad, Encarnación de Díaz, Región Altos Norte, Jalisco, 47270, México",
+   "address": {
+    "amenity": "La Soledad",
+    "road": "Camino a La Soledad",
+    "town": "Encarnación de Díaz",
+    "county": "Encarnación de Díaz",
+    "state_district": "Región Altos Norte",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "47270",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.5343940",
+    "21.5344940",
+    "-102.1881060",
+    "-102.1880060"
+   ]
+  },
+  {
+   "place_id": 310058539,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3802529717,
+   "lat": "20.8952780",
+   "lon": "-103.3763890",
+   "class": "amenity",
+   "type": "kindergarten",
+   "place_rank": 30,
+   "importance": 9.99999999995449e-06,
+   "addresstype": "amenity",
+   "name": "La Soledad",
+   "display_name": "La Soledad, Salida de Cañón Azul turquesa (pendiente pronunciada), Zapopan, Región Centro, Jalisco, 45220, México",
+   "address": {
+    "amenity": "La Soledad",
+    "road": "Salida de Cañón Azul turquesa (pendiente pronunciada)",
+    "county": "Zapopan",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45220",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.8952280",
+    "20.8953280",
+    "-103.3764390",
+    "-103.3763390"
+   ]
+  }
+ ],
+ "Colimilla, Jalisco": [
+  {
+   "place_id": 314544259,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 7879323464,
+   "lat": "20.6960535",
+   "lon": "-103.1813652",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671914168001826,
+   "addresstype": "village",
+   "name": "Colimilla",
+   "display_name": "Colimilla, Zapotlanejo, Región Centro, Jalisco, 45434, México",
+   "address": {
+    "village": "Colimilla",
+    "county": "Zapotlanejo",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45434",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.6760535",
+    "20.7160535",
+    "-103.2013652",
+    "-103.1613652"
+   ]
+  },
+  {
+   "place_id": 435892471,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 14491557001,
+   "lat": "20.3613889",
+   "lon": "-103.8419444",
+   "class": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.1333733340962844,
+   "addresstype": "hamlet",
+   "name": "Colimilla",
+   "display_name": "Colimilla, Cocula, Región Valles, Jalisco, 48500, México",
+   "address": {
+    "hamlet": "Colimilla",
+    "town": "Cocula",
+    "county": "Cocula",
+    "state_district": "Región Valles",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "48500",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.3413889",
+    "20.3813889",
+    "-103.8619444",
+    "-103.8219444"
+   ]
+  },
+  {
+   "place_id": 311096206,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 9632964934,
+   "lat": "20.6846700",
+   "lon": "-103.2461300",
+   "class": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 7.07431143663236e-05,
+   "addresstype": "highway",
+   "name": "Colimilla",
+   "display_name": "Colimilla, Anillo Periférico Oriente Manuel Gómez Morín, Coyula, Tonalá, Región Centro, Jalisco, 45413, México",
+   "address": {
+    "highway": "Colimilla",
+    "road": "Anillo Periférico Oriente Manuel Gómez Morín",
+    "town": "Coyula",
+    "county": "Tonalá",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45413",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.6846200",
+    "20.6847200",
+    "-103.2461800",
+    "-103.2460800"
+   ]
+  },
+  {
+   "place_id": 312101835,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3802520640,
+   "lat": "20.7680560",
+   "lon": "-104.9202780",
+   "class": "amenity",
+   "type": "kindergarten",
+   "place_rank": 30,
+   "importance": 3.750133516437045e-05,
+   "addresstype": "amenity",
+   "name": "Colimilla",
+   "display_name": "Colimilla, Carretera Guadalajara - Puerto Vallarta, El Nogalito, San Sebastián del Oeste, Región Sierra Occidental, Jalisco, 49801, México",
+   "address": {
+    "amenity": "Colimilla",
+    "road": "Carretera Guadalajara - Puerto Vallarta",
+    "village": "El Nogalito",
+    "county": "San Sebastián del Oeste",
+    "state_district": "Región Sierra Occidental",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "49801",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.7680060",
+    "20.7681060",
+    "-104.9203280",
+    "-104.9202280"
+   ]
+  }
+ ],
+ "Tamazula de Gordiano, Jalisco": [
+  {
+   "place_id": 313467680,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5606419,
+   "lat": "19.6853653",
+   "lon": "-103.1700670",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.4413627555089302,
+   "addresstype": "county",
+   "name": "Tamazula de Gordiano",
+   "display_name": "Tamazula de Gordiano, Región Sureste, Jalisco, México",
+   "address": {
+    "county": "Tamazula de Gordiano",
+    "state_district": "Región Sureste",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "19.4379913",
+    "19.9331296",
+    "-103.4294120",
+    "-102.9992051"
+   ]
+  },
+  {
+   "place_id": 313120462,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6140873479,
+   "lat": "19.6750778",
+   "lon": "-103.2540002",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Tamazula de Gordiano",
+   "display_name": "Tamazula de Gordiano, Región Sureste, Jalisco, 49687, México",
+   "address": {
+    "town": "Tamazula de Gordiano",
+    "county": "Tamazula de Gordiano",
+    "state_district": "Región Sureste",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "49687",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "19.6350778",
+    "19.7150778",
+    "-103.2940002",
+    "-103.2140002"
+   ]
+  }
+ ],
+ "Temacapulín, Jalisco": [
+  {
+   "place_id": 312198180,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3802539288,
+   "lat": "21.1883330",
+   "lon": "-102.7066670",
+   "class": "amenity",
+   "type": "kindergarten",
+   "place_rank": 30,
+   "importance": 9.99999999995449e-06,
+   "addresstype": "amenity",
+   "name": "Temacapulin",
+   "display_name": "Temacapulin, Privada Pípila, Cañadas de Obregón, Región Altos Sur, Jalisco, 47361, México",
+   "address": {
+    "amenity": "Temacapulin",
+    "road": "Privada Pípila",
+    "village": "Cañadas de Obregón",
+    "county": "Cañadas de Obregón",
+    "state_district": "Región Altos Sur",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "47361",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.1882830",
+    "21.1883830",
+    "-102.7067170",
+    "-102.7066170"
+   ]
+  }
+ ],
+ "Cuquío, Jalisco": [
+  {
+   "place_id": 312219921,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605737,
+   "lat": "20.9494924",
+   "lon": "-103.0314246",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.44081797074058054,
+   "addresstype": "county",
+   "name": "Cuquío",
+   "display_name": "Cuquío, Región Centro, Jalisco, México",
+   "address": {
+    "county": "Cuquío",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.7913344",
+    "21.1080896",
+    "-103.1826798",
+    "-102.8755699"
+   ]
+  },
+  {
+   "place_id": 312450991,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1267449865,
+   "lat": "20.9286245",
+   "lon": "-103.0225269",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Cuquío",
+   "display_name": "Cuquío, Región Centro, Jalisco, 45480, México",
+   "address": {
+    "town": "Cuquío",
+    "county": "Cuquío",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45480",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.8886245",
+    "20.9686245",
+    "-103.0625269",
+    "-102.9825269"
+   ]
+  }
+ ],
+ "Acatic, Jalisco": [
+  {
+   "place_id": 311900214,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605456,
+   "lat": "20.7805923",
+   "lon": "-102.9101603",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.4381054293548757,
+   "addresstype": "town",
+   "name": "Acatic",
+   "display_name": "Acatic, Región Altos Sur, Jalisco, México",
+   "address": {
+    "town": "Acatic",
+    "state_district": "Región Altos Sur",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.6631995",
+    "20.8744129",
+    "-103.0421146",
+    "-102.8044863"
+   ]
+  }
+ ],
+ "El Molote, Nayarit": [
+  {
+   "place_id": 315032806,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 10049547198,
+   "lat": "21.2837763",
+   "lon": "-105.0129892",
+   "class": "natural",
+   "type": "volcano",
+   "place_rank": 18,
+   "importance": 0.16004793392843517,
+   "addresstype": "volcano",
+   "name": "Cerro el Molote",
+   "display_name": "Cerro el Molote, Compostela, Nayarit, México",
+   "address": {
+    "volcano": "Cerro el Molote",
+    "town": "Compostela",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.2837263",
+    "21.2838263",
+    "-105.0130392",
+    "-105.0129392"
+   ]
+  }
+ ],
+ "Las Varas, Nayarit": [
+  {
+   "place_id": 313963042,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1540594233,
+   "lat": "21.1805677",
+   "lon": "-105.1365019",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004793392843517,
+   "addresstype": "town",
+   "name": "Las Varas",
+   "display_name": "Las Varas, Compostela, Nayarit, 63715, México",
+   "address": {
+    "town": "Las Varas",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "postcode": "63715",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.1405677",
+    "21.2205677",
+    "-105.1765019",
+    "-105.0965019"
+   ]
+  }
+ ],
+ "Nuevo Ixtlán, Nayarit": [
+  {
+   "place_id": 315379419,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1385109003,
+   "lat": "21.0340146",
+   "lon": "-104.3920904",
+   "class": "landuse",
+   "type": "cemetery",
+   "place_rank": 24,
+   "importance": 0.08004000076295106,
+   "addresstype": "cemetery",
+   "name": "Panteón Nuevo",
+   "display_name": "Panteón Nuevo, Ixtlán del Río, Nayarit, México",
+   "address": {
+    "cemetery": "Panteón Nuevo",
+    "town": "Ixtlán del Río",
+    "county": "Ixtlán del Río",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.0326354",
+    "21.0348322",
+    "-104.3927488",
+    "-104.3914782"
+   ]
+  }
+ ],
+ "San Pedro Lagunillas, Nayarit": [
+  {
+   "place_id": 313965635,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5606275,
+   "lat": "21.1669896",
+   "lon": "-104.7179133",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.3363461829037416,
+   "addresstype": "county",
+   "name": "San Pedro Lagunillas",
+   "display_name": "San Pedro Lagunillas, Nayarit, México",
+   "address": {
+    "county": "San Pedro Lagunillas",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.0060335",
+    "21.3279858",
+    "-104.8783537",
+    "-104.6187135"
+   ]
+  },
+  {
+   "place_id": 313983539,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6287541505,
+   "lat": "21.2184995",
+   "lon": "-104.7526251",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "San Pedro Lagunillas",
+   "display_name": "San Pedro Lagunillas, Nayarit, 63800, México",
+   "address": {
+    "town": "San Pedro Lagunillas",
+    "county": "San Pedro Lagunillas",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "postcode": "63800",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.1784995",
+    "21.2584995",
+    "-104.7926251",
+    "-104.7126251"
+   ]
+  }
+ ],
+ "Jala, Nayarit": [
+  {
+   "place_id": 313981141,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605908,
+   "lat": "21.2025645",
+   "lon": "-104.4450318",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.35642684290255977,
+   "addresstype": "county",
+   "name": "Jala",
+   "display_name": "Jala, Nayarit, México",
+   "address": {
+    "county": "Jala",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.0539203",
+    "21.3512630",
+    "-104.5623663",
+    "-104.2375764"
+   ]
+  },
+  {
+   "place_id": 314045180,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5701098484,
+   "lat": "21.1031191",
+   "lon": "-104.4368432",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Jala",
+   "display_name": "Jala, Nayarit, 63890, México",
+   "address": {
+    "town": "Jala",
+    "county": "Jala",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "postcode": "63890",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.0631191",
+    "21.1431191",
+    "-104.4768432",
+    "-104.3968432"
+   ]
+  }
+ ],
+ "La Soledad, Zapopan, Jalisco": [
+  {
+   "place_id": 312224241,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3802580357,
+   "lat": "20.8952780",
+   "lon": "-103.3763890",
+   "class": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 9.99999999995449e-06,
+   "addresstype": "amenity",
+   "name": "La Soledad",
+   "display_name": "La Soledad, Salida de Cañón Azul turquesa (pendiente pronunciada), Zapopan, Región Centro, Jalisco, 45054, México",
+   "address": {
+    "amenity": "La Soledad",
+    "road": "Salida de Cañón Azul turquesa (pendiente pronunciada)",
+    "county": "Zapopan",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45054",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.8952280",
+    "20.8953280",
+    "-103.3764390",
+    "-103.3763390"
+   ]
+  },
+  {
+   "place_id": 312232195,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3802529717,
+   "lat": "20.8952780",
+   "lon": "-103.3763890",
+   "class": "amenity",
+   "type": "kindergarten",
+   "place_rank": 30,
+   "importance": 9.99999999995449e-06,
+   "addresstype": "amenity",
+   "name": "La Soledad",
+   "display_name": "La Soledad, Salida de Cañón Azul turquesa (pendiente pronunciada), Zapopan, Región Centro, Jalisco, 45220, México",
+   "address": {
+    "amenity": "La Soledad",
+    "road": "Salida de Cañón Azul turquesa (pendiente pronunciada)",
+    "county": "Zapopan",
+    "state_district": "Región Centro",
+    "state": "Jalisco",
+    "ISO3166-2-lvl4": "MX-JAL",
+    "postcode": "45220",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.8952280",
+    "20.8953280",
+    "-103.3764390",
+    "-103.3763390"
+   ]
+  }
+ ],
+ "Rincón de Guayabitos, Nayarit": [
+  {
+   "place_id": 313622884,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1540594266,
+   "lat": "21.0258485",
+   "lon": "-105.2648900",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.1679799034751623,
+   "addresstype": "village",
+   "name": "Rincón de Guayabitos",
+   "display_name": "Rincón de Guayabitos, Compostela, Nayarit, 63727, México",
+   "address": {
+    "village": "Rincón de Guayabitos",
+    "town": "Compostela",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "postcode": "63727",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.0058485",
+    "21.0458485",
+    "-105.2848900",
+    "-105.2448900"
+   ]
+  },
+  {
+   "place_id": 310651454,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 12156766400,
+   "lat": "22.5986985",
+   "lon": "-105.1750253",
+   "class": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.1333433333333333,
+   "addresstype": "hamlet",
+   "name": "Rincón de Guayabitos",
+   "display_name": "Rincón de Guayabitos, Huajicori, Nayarit, México",
+   "address": {
+    "hamlet": "Rincón de Guayabitos",
+    "county": "Huajicori",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "22.5786985",
+    "22.6186985",
+    "-105.1950253",
+    "-105.1550253"
+   ]
+  },
+  {
+   "place_id": 314265595,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 671309849,
+   "lat": "21.4606191",
+   "lon": "-104.9073992",
+   "class": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053390128175783896,
+   "addresstype": "residential",
+   "name": "Rincón de Guayabitos",
+   "display_name": "Rincón de Guayabitos, Rincón de Xalli, Xalisco, Nayarit, 63787, México",
+   "address": {
+    "road": "Rincón de Guayabitos",
+    "neighbourhood": "Rincón de Xalli",
+    "town": "Xalisco",
+    "county": "Xalisco",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "postcode": "63787",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.4606137",
+    "21.4606244",
+    "-104.9077532",
+    "-104.9070451"
+   ]
+  }
+ ]
+}

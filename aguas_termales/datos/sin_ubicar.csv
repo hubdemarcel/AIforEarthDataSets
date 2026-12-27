@@ -1,0 +1,2 @@
+id,nombre,estado,municipio,tipo,n_manifestaciones,temp_min_c,temp_max_c,gasto_lps,quimica,ph,lat,lon,consulta,fuente,nota,precision,ubicado_en
+JAL-03,Los Pozos,Jalisco,,zona geotérmica,3.0,30.0,32.0,10-50,bicarbonatada sódica,8.2-8.3,,,,INEGI 2000 cuadro 6.2 (CNA 1996),"sin ubicar: el nombre Los Pozos se repite; la tabla la pone entre las zonas de Zacoalco–Acatlán, pero el geocodificador da Huejúcar (norte). Falta confirmar",sin ubicar,
