@@ -82,3 +82,37 @@ Consecuencias para el método:
 - Si la prueba de la fase 1 se corre ya, antes de tener puntos, solo para ver el orden de
   magnitud.
 - Orden de los estados después de Oaxaca.
+
+## Cómo retomar (estado al 2026-12-27)
+
+Rama: `claude/cloud-credit-session-8fee9m`. Hecho y subido: 14QQD y 14QRD con reglas, AlphaEarth
+2018 y 2025, agave probable, pruebas de anomalías y validación con la altura de Meta
+(`resultados/mezcal/validacion_meta/README.md`: el agave probable estaba en terreno abierto,
+7 % con árboles contra 44 % de la selva baja; sin señal de desmonte para plantar).
+
+Los `.tif` no se suben (los de AlphaEarth pesan ~1.7 GB). Para regenerar un mosaico, en este orden
+(en una máquina de 15 GB usar `--simultaneos 1` en `mosaico.py`, si no se queda sin memoria):
+
+```bash
+M=14QQD; D=agricultura/resultados/mezcal/$M
+python -m agricultura.mosaico --mosaico $M --salida $D --simultaneos 1          # ~1 h, reglas
+python -m agricultura.alphaearth_mosaico --mosaico $M --anio 2025 --salida $D    # ~7 min
+python -m agricultura.alphaearth_mosaico --mosaico $M --anio 2018 --salida $D    # ~7 min
+python -m agricultura.mezcal_probable --mosaico $D --referencia agricultura/resultados/mezcal/14QQD
+python -m agricultura.mezcal_anomalias --mosaico $D                              # solo 14QQD
+python -m agricultura.validar_altura_meta --mosaicos agricultura/resultados/mezcal/14QQD \
+    agricultura/resultados/mezcal/14QRD --salida agricultura/resultados/mezcal/validacion_meta
+```
+
+Acceso a datos sin cuenta: Sentinel-2 y Copernicus DEM (AWS), AlphaEarth (Source Cooperative por
+`s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop`), altura de Meta
+(`dataforgood-fb-data`). Bloqueados en el entorno: Planetary Computer, NASA Earthdata (GEDI),
+imagen de alta resolución (Esri, Google, Bing).
+
+Pendientes, en orden:
+1. Escalar el agave probable a 14QPD y los mosaicos vecinos al sur de Oaxaca.
+2. Página con los municipios candidatos a agave no reportado (Coatecas Altas, La Pe, Ocotlán,
+   Ejutla, Zoquitlán, Quiatoni) y sus manchas.
+3. Aplicar en Oaxaca: sacar la cohorte 2024 del conteo o pedir que AlphaEarth la confirme.
+4. Sin etiquetas humanas (0 respuestas en la página de mezcal): si algún día hay quien marque, la
+   comparación por punto está lista con `analisis_embeddings.py`.
