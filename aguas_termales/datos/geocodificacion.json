@@ -1716,5 +1716,124 @@
     "-104.9070451"
    ]
   }
+ ],
+ "Amatlán de Cañas, Nayarit": [
+  {
+   "place_id": 314455689,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605505,
+   "lat": "20.7992546",
+   "lon": "-104.3972115",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.34188389141160974,
+   "addresstype": "county",
+   "name": "Amatlán de Cañas",
+   "display_name": "Amatlán de Cañas, Nayarit, México",
+   "address": {
+    "county": "Amatlán de Cañas",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.6032209",
+    "20.9957172",
+    "-104.6290880",
+    "-104.2363828"
+   ]
+  },
+  {
+   "place_id": 314313592,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2048104420,
+   "lat": "20.8078223",
+   "lon": "-104.4045989",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Amatlán de Cañas",
+   "display_name": "Amatlán de Cañas, Nayarit, 63961, México",
+   "address": {
+    "town": "Amatlán de Cañas",
+    "county": "Amatlán de Cañas",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "postcode": "63961",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.7678223",
+    "20.8478223",
+    "-104.4445989",
+    "-104.3645989"
+   ]
+  }
+ ],
+ "Ahuacatlán, Nayarit": [
+  {
+   "place_id": 314248552,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5605473,
+   "lat": "21.0512498",
+   "lon": "-104.5614685",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.348606766793213,
+   "addresstype": "county",
+   "name": "Ahuacatlán",
+   "display_name": "Ahuacatlán, Nayarit, México",
+   "address": {
+    "county": "Ahuacatlán",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "20.9241590",
+    "21.1782492",
+    "-104.7316638",
+    "-104.4058846"
+   ]
+  },
+  {
+   "place_id": 311205366,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5714402379,
+   "lat": "21.0525489",
+   "lon": "-104.4842116",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004000076295108,
+   "addresstype": "town",
+   "name": "Ahuacatlán",
+   "display_name": "Ahuacatlán, Nayarit, México",
+   "address": {
+    "town": "Ahuacatlán",
+    "county": "Ahuacatlán",
+    "state": "Nayarit",
+    "ISO3166-2-lvl4": "MX-NAY",
+    "country": "México",
+    "country_code": "mx"
+   },
+   "boundingbox": [
+    "21.0125489",
+    "21.0925489",
+    "-104.5242116",
+    "-104.4442116"
+   ]
+  }
  ]
 }
